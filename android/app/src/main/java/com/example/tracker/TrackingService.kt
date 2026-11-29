@@ -25,9 +25,9 @@ class TrackingService : Service() {
         .build()
 
     // ---- change these ----
-    private val owner = "YOUR_GITHUB_USER"
-    private val repo  = "tracker"
-    private val token = "github_pat_XXXXXXXXXXXXXXXXXXXX"
+    private val owner = "rashminashen250-cloud"
+    private val repo  = "4n-tracker"
+    private val token = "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"
     private val deviceId = "phone1"
     // ----------------------
 
