@@ -7,9 +7,9 @@ final class LocationAgent: NSObject, CLLocationManagerDelegate {
     private let mgr = CLLocationManager()
 
     // ---- change these ----
-    private let owner = "YOUR_GITHUB_USER"
-    private let repo  = "tracker"
-    private let token = "github_pat_XXXXXXXXXXXXXXXXXXXX"
+    private let owner = "rashminashen250-cloud"
+    private let repo  = "4n-tracker"
+    private let token = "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"
     private let deviceId = "phone1"
     // ----------------------
 
